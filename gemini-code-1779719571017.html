@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samantharobertsonmiller | Elite Cyber-Book Marketing Agency</title>
+    <meta name="description" content="Transform your manuscript into an unforgettable masterpiece brand. Luxury book marketing, Amazon optimization, and cinematic promotion for elite authors.">
+    
+    <!-- Google Fonts: Playfair Display for Literary Luxury, Inter for Modern Architecture -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght=0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- DESIGN SYSTEM & TOKENS --- */
+        :root {
+            --bg-pure: #090514;       /* Deepest Velvet Purple */
+            --bg-soft: #130B24;       /* Mid-Tone Cyber Purple */
+            --bg-card: rgba(25, 14, 46, 0.7); /* Translucent Glassmorphism Purple */
+            --text-light: #F4F0FA;    /* Crisp, clean off-white */
+            --text-muted: #9D91B3;    /* Soft Muted Lavender/Silver */
+            --neon-blue: #00F0FF;     /* Intense Electric Neon Blue */
+            --neon-purple: #D000FF;   /* Vivid Hot Magenta/Purple */
+            --glow-blue: rgba(0, 240, 255, 0.25);
+            --border-purple: rgba(208, 0, 255, 0.15);
+            --font-serif: 'Playfair Display', Georgia, serif;
+            --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+            --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* --- GLOBAL RESET & BASE --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            background-color: var(--bg-pure);
+            color: var(--text-light);
+            font-family: var(--font-sans);
+            overflow-x: hidden;
+        }
+
+        body {
+            position: relative;
+            background-color: var(--bg-pure);
+        }
+
+        /* --- IMMERSIVE NEON BACKGROUND CINEMATICS --- */
+        .ambient-glow-1 {
+            position: fixed;
+            top: -10%;
+            right: -10%;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(0, 240, 255, 0.12) 0%, rgba(9,5,20,0) 70%);
+            z-index: -1;
+            pointer-events: none;
+            animation: slowPulse 10s ease-in-out infinite alternate;
+        }
+
+        .ambient-glow-2 {
+            position: fixed;
+            bottom: -10%;
+            left: -10%;
+            width: 65vw;
+            height: 65vw;
+            background: radial-gradient(circle, rgba(208, 0, 255, 0.1) 0%, rgba(9,5,20,0) 70%);
+            z-index: -1;
+            pointer-events: none;
+            animation: slowPulse 15s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes slowPulse {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(4%, 6%) scale(1.15); }
+        }
+
+        /* --- TYPOGRAPHY SYSTEM --- */
+        h1, h2, h3, .literary-accent {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            letter-spacing: -0.01em;
+            line-height: 1.15;
+            color: var(--text-light);
+        }
+
+        p {
+            line-height: 1.7;
+            font-weight: 300;
+            color: var(--text-muted);
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(9, 5, 20, 0.85);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border-bottom: 1px solid rgba(0, 240, 255, 0.08);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 4%;
+            transition: var(--transition-smooth);
+        }
+
+        .logo {
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text-light);
+            letter-spacing: -0.03em;
+        }
+
+        .logo span {
+            color: var(--neon-blue);
+            text-shadow: 0 0 15px var(--neon-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--neon-blue);
+            box-shadow: 0 0 10px var(--neon-blue);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: var(--neon-blue);
+            text-shadow: 0 0 8px rgba(0, 240, 255, 0.4);
+        }
+
+        /* --- BUTTONS --- */
+        .btn-group {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 2.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1.1rem 2.4rem;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #1A0066 0%, #002244 100%);
+            color: var(--text-light);
+            border: 1px solid var(--neon-blue);
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--neon-purple) 0%, #440066 100%);
+            border-color: var(--neon-purple);
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px rgba(208, 0, 255, 0.5);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--neon-blue);
+            color: var(--neon-blue);
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* --- REUSABLE STRUCTURES --- */
+        section {
+            padding: 10rem 4% 8rem 4%;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-tag {
+            font-family: var(--font-sans);
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-size: 0.8rem;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+            margin-bottom: 1rem;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            margin-bottom: 3rem;
+            max-width: 800px;
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-top: 8rem;
+        }
+
+        .hero-layout {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: clamp(3.5rem, 6vw, 5.5rem);
+            line-height: 1.05;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .hero-subheadline {
+            font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+            max-width: 600px;
+            animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Cinematic Book Canvas Component */
+        .hero-visual-canvas {
+            position: relative;
+            width: 100%;
+            height: 550px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .cinematic-book-shadow {
+            position: absolute;
+            width: 300px;
+            height: 420px;
+            background: linear-gradient(135deg, var(--neon-blue) 0%, var(--neon-purple) 100%);
+            transform: rotate(-6deg) translate(-20px, -10px);
+            filter: blur(25px);
+            opacity: 0.3;
+            border-radius: 4px;
+        }
+
+        .cinematic-book-container {
+            position: relative;
+            width: 320px;
+            height: 460px;
+            background: #140E28;
+            border-left: 6px solid var(--neon-blue);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+            transform: rotate(-2deg);
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 3rem 2rem;
+            border-radius: 2px 8px 8px 2px;
+            overflow: hidden;
+            border-top: 1px solid rgba(0, 240, 255, 0.15);
+            border-right: 1px solid rgba(208, 0, 255, 0.15);
+        }
+
+        .cinematic-book-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 2%, rgba(0,0,0,0.3) 3%, rgba(255,255,255,0) 5%);
+            pointer-events: none;
+        }
+
+        .cinematic-book-container:hover {
+            transform: rotate(0deg) scale(1.03) translateY(-10px);
+            box-shadow: 0 30px 60px var(--glow-blue);
+            border-left-color: var(--neon-purple);
+        }
+
+        .book-spine-accent {
+            font-family: var(--font-sans);
+            font-size: 0.7rem;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--neon-blue);
+            font-weight: 600;
+        }
+
+        .book-main-title {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            color: var(--text-light);
+            line-height: 1.2;
+            margin-top: 1rem;
+        }
+
+        .book-author-mark {
+            font-family: var(--font-sans);
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 1.5rem;
+        }
+
+        .floating-particle {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: var(--neon-blue);
+            border-radius: 50%;
+            opacity: 0.7;
+            box-shadow: 0 0 10px var(--neon-blue);
+            animation: floatUp 8s infinite linear;
+        }
+
+        /* --- ABOUT SECTION --- */
+        #about {
+            border-top: 1px solid rgba(208, 0, 255, 0.08);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+            align-items: flex-start;
+        }
+
+        .about-narrative {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            line-height: 1.5;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        /* --- SERVICES SECTION --- */
+        #services {
+            background-color: var(--bg-soft);
+            max-width: 100%;
+            padding-left: 4%;
+            padding-right: 4%;
+        }
+
+        .services-wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .service-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-purple);
+            padding: 3.5rem 2.5rem;
+            transition: var(--transition-smooth);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 380px;
+            border-radius: 6px;
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-purple));
+            box-shadow: 0 0 12px var(--neon-blue);
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: var(--transition-smooth);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(25, 14, 46, 0.9);
+            border-color: var(--neon-blue);
+            box-shadow: 0 20px 40px rgba(0, 240, 255, 0.15);
+        }
+
+        .service-card:hover::after {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .service-icon {
+            font-family: var(--font-serif);
+            font-size: 2.5rem;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .service-title {
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        /* --- TRUST & CREDIBILITY (METRICS) --- */
+        .metrics-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-top: 6rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            padding-top: 4rem;
+        }
+
+        .metric-item .number {
+            font-family: var(--font-serif);
+            font-size: 4rem;
+            color: var(--neon-blue);
+            text-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+            line-height: 1;
+            margin-bottom: 0.5rem;
+        }
+
+        .metric-item .label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+        }
+
+        /* --- PORTFOLIO SECTION --- */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+        }
+
+        .portfolio-case {
+            overflow: hidden;
+            border-bottom: 1px solid rgba(208, 0, 255, 0.1);
+            padding-bottom: 3rem;
+        }
+
+        .portfolio-img-wrapper {
+            width: 100%;
+            height: 500px;
+            background-color: #120A21;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 2rem;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            border-radius: 6px;
+            border: 1px solid rgba(208, 0, 255, 0.05);
+        }
+
+        .portfolio-case:hover .portfolio-img-wrapper {
+            background-color: var(--bg-soft);
+            box-shadow: inset 0 0 50px rgba(0, 240, 255, 0.05), 0 20px 45px rgba(0, 240, 255, 0.15);
+            border-color: rgba(0, 240, 255, 0.3);
+        }
+
+        .case-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .case-title {
+            font-size: 1.8rem;
+            color: var(--text-light);
+        }
+
+        .case-stat {
+            font-family: var(--font-sans);
+            font-weight: 600;
+            color: var(--neon-blue);
+            text-shadow: 0 0 5px rgba(0, 240, 255, 0.2);
+            font-size: 1.1rem;
+        }
+
+        /* --- TESTIMONIALS --- */
+        .testimonial-slider {
+            margin-top: 4rem;
+            max-width: 900px;
+        }
+
+        .testimonial-quote {
+            font-family: var(--font-serif);
+            font-size: 2.2rem;
+            line-height: 1.4;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .testimonial-author {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--neon-purple);
+            text-shadow: 0 0 8px rgba(208, 0, 255, 0.2);
+            font-weight: 600;
+        }
+
+        /* --- CONTACT SECTION --- */
+        #contact {
+            background-color: #06030D;
+            color: #ffffff;
+            max-width: 100%;
+            padding-left: 4%;
+            padding-right: 4%;
+            border-top: 1px solid rgba(0, 240, 255, 0.1);
+        }
+
+        #contact .services-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 2.5rem;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            padding: 1rem 0;
+            color: #ffffff;
+            font-family: var(--font-sans);
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-bottom-color: var(--neon-blue);
+            box-shadow: 0 1px 0 var(--neon-blue);
+        }
+
+        .form-label {
+            position: absolute;
+            top: 1rem;
+            left: 0;
+            color: rgba(255, 255, 255, 0.4);
+            pointer-events: none;
+            transition: var(--transition-smooth);
+            font-size: 0.95rem;
+        }
+
+        .form-input:focus ~ .form-label,
+        .form-input:not(:placeholder-shown) ~ .form-label {
+            top: -1.2rem;
+            font-size: 0.75rem;
+            color: var(--neon-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #030107;
+            color: rgba(255, 255, 255, 0.3);
+            padding: 3rem 4%;
+            text-align: center;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.02);
+            letter-spacing: 0.05em;
+        }
+
+        /* --- ANIMATION KEYFRAMES --- */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0) scale(1); opacity: 0; }
+            50% { opacity: 0.7; }
+            100% { transform: translateY(-100px) scale(0.8); opacity: 0; }
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 1024px) {
+            .hero-layout, .about-grid, #contact .services-wrapper {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+            .hero-visual-canvas {
+                height: 480px;
+            }
+            nav {
+                padding: 1.5rem 6%;
+            }
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient Visual Glow Artifacts -->
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+
+    <!-- Navigation Header -->
+    <nav>
+        <a href="#" class="logo">Samantharobertsonmiller<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">The Philosophy</a></li>
+            <li><a href="#services">Strategies</a></li>
+            <li><a href="#portfolio">Case Studies</a></li>
+            <li><a href="#contact">Initiate Consultation</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Framework -->
+    <section id="hero">
+        <div class="hero-layout">
+            <div>
+                <span class="section-tag">Elite Book Architecture</span>
+                <h1 class="hero-title">Your Story Deserves the World’s Attention.</h1>
+                <p class="hero-subheadline">We help masterclass authors transform exceptional manuscripts into timeless, unforgettable global literature brands through elite, bespoke marketing and creative promotion.</p>
+                <div class="btn-group">
+                    <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+                    <a href="#services" class="btn btn-secondary">View Services</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual-canvas">
+                <!-- Floating Ambient Particles -->
+                <div class="floating-particle" style="top:20%; left:10%; animation-delay:0s;"></div>
+                <div class="floating-particle" style="top:60%; left:80%; animation-delay:2s;"></div>
+                <div class="floating-particle" style="top:80%; left:20%; animation-delay:4s;"></div>
+                
+                <div class="cinematic-book-shadow"></div>
+                <div class="cinematic-book-container">
+                    <div class="book-spine-accent">Volume I</div>
+                    <div class="book-main-title">The Art of Becoming Unforgettable.</div>
+                    <div class="book-author-mark">Samantharobertsonmiller</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy/About Framework -->
+    <section id="about">
+        <span class="section-tag">The Philosophy</span>
+        <h2 class="section-title">We do not simply market books. We engineer cultural legacies.</h2>
+        <div class="about-grid">
+            <div>
+                <p class="about-narrative">True literature is an extension of the soul. We approach your work with the profound reverence it commands, crafting calculated luxury campaigns designed to resonate emotionally with readers globally.</p>
+            </div>
+            <div>
+                <p style="margin-bottom: 1.5rem;">At Samantharobertsonmiller, we merge elite aesthetic positioning with hyper-optimized algorithms. We decipher the core psychological blueprint of your narrative, converting casual readers into lifelong patrons of your literary universe.</p>
+                <p>From prestigious design choices to highly competitive architectural placements on global retail engines, we provide unparalleled visibility metrics for high-profile authors.</p>
+            </div>
+        </div>
+
+        <!-- Trust Indicators & Performance Metrics -->
+        <div class="metrics-bar">
+            <div class="metric-item">
+                <div class="number">42</div>
+                <div class="label">Amazon Bestsellers Engineered</div>
+            </div>
+            <div class="metric-item">
+                <div class="number">12M+</div>
+                <div class="label">Reader Audiences Cultivated</div>
+            </div>
+            <div class="metric-item">
+                <div class="number">100%</div>
+                <div class="label">Elite Literary Retention</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Strategy Framework -->
+    <section id="services">
+        <div class="services-wrapper">
+            <span class="section-tag">Strategic Pillars</span>
+            <h2 class="section-title">Comprehensive, bespoke promotional architectures.</h2>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 01</div>
+                        <h3 class="service-title">Book Marketing & Placement</h3>
+                    </div>
+                    <p class="service-desc">Immersive, high-visibility cross-channel campaigns targeted specifically at demographics ready to champion your perspective.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 02</div>
+                        <h3 class="service-title">Amazon Metadata Optimization</h3>
+                    </div>
+                    <p class="service-desc">Deep algorithmic tailoring via comprehensive keyword indexing and category restructuring to trigger immediate bestseller positioning.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 03</div>
+                        <h3 class="service-title">Cinematic Book Trailers</h3>
+                    </div>
+                    <p class="service-desc">Bespoke Hollywood-grade visual teaser generation to capture abstract themes and present your story beautifully on digital channels.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 04</div>
+                        <h3 class="service-title">Kindle Thumbnail & Cover Design</h3>
+                    </div>
+                    <p class="service-desc">Luxury typography curation combined with high-contrast minimalist graphic elements designed to dominate smartphone digital storefronts.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 05</div>
+                        <h3 class="service-title">Synopsis Revamping</h3>
+                    </div>
+                    <p class="service-desc">Psychological copywriting that heightens narrative tension, leaving prospective readers incapable of exiting the page without downloading.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 06</div>
+                        <h3 class="service-title">TikTok & Creator Promotions</h3>
+                    </div>
+                    <p class="service-desc">Strategic synchronization with premium literary influencers and book-oriented creators to stimulate viral organic distribution vectors.</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 07</div>
+                        <h3 class="service-title">Review & Social Proof Services</h3>
+                    </div>
+                    <p class="service-desc">Ethical coordination with editorial networks and high-authority reviewers to establish absolute immediate critical validation.</p>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="service-card">
+                    <div>
+                        <div class="service-icon">// 08</div>
+                        <h3 class="service-title">Author Branding & Web Design</h3>
+                    </div>
+                    <p class="service-desc">Constructing pristine digital properties and premium aesthetic ecosystems that transform individual writers into institutionally elite figures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & Proof Framework -->
+    <section id="portfolio">
+        <span class="section-tag">Case Studies</span>
+        <h2 class="section-title">Selected literary triumphs.</h2>
+        
+        <div class="portfolio-grid">
+            <!-- Case 1 -->
+            <div class="portfolio-case">
+                <div class="portfolio-img-wrapper">
+                    <div class="cinematic-book-container" style="transform: scale(0.85); width: 240px; height: 350px; border-left-color: var(--neon-blue);">
+                        <div class="book-spine-accent" style="color:var(--text-light)">Fiction</div>
+                        <div class="book-main-title" style="font-size: 1.5rem;">Echoes of the Crimson Sky</div>
+                        <div class="book-author-mark">Historical Fiction</div>
+                    </div>
+                </div>
+                <div class="case-meta">
+                    <h3 class="case-title">Echoes of the Crimson Sky</h3>
+                    <span class="case-stat">+340% Amazon Sales Growth</span>
+                </div>
+            </div>
+
+            <!-- Case 2 -->
+            <div class="portfolio-case">
+                <div class="portfolio-img-wrapper">
+                    <div class="cinematic-book-container" style="transform: scale(0.85); width: 240px; height: 350px; border-left-color: var(--neon-purple)">
+                        <div class="book-spine-accent">Monograph</div>
+                        <div class="book-main-title" style="font-size: 1.5rem;">The Architecture of Thought</div>
+                        <div class="book-author-mark">Non-Fiction Elite</div>
+                    </div>
+                </div>
+                <div class="case-meta">
+                    <h3 class="case-title">The Architecture of Thought</h3>
+                    <span class="case-stat">#1 New Release (14 consecutive weeks)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Single Premium Testimonial Interface -->
+        <div class="testimonial-slider">
+            <p class="testimonial-quote">“Samantharobertsonmiller changed the entire dynamic of my release. They treated my manuscript not just like a consumer product, but like high art. The execution was flawless, premium, and stunningly effective.”</p>
+            <div class="testimonial-author">Eleanor Vance, NYT Bestselling Novelist</div>
+        </div>
+    </section>
+
+    <!-- Contact & Engagement Form -->
+    <section id="contact">
+        <div class="services-wrapper">
+            <div>
+                <span class="section-tag" style="color: var(--neon-blue);">Initiate Contact</span>
+                <h2 class="section-title">Let us write your brand's next monumental chapter.</h2>
+                <p style="color: var(--text-muted); max-width: 450px; margin-bottom: 2rem;">Spaces within our premium elite marketing cohorts are strictly finite to ensure singular operational focus for chosen clients. Reach out to coordinate an analytical evaluation.</p>
+                <p style="color: var(--neon-blue); font-weight: 500; text-shadow: 0 0 10px rgba(0, 240, 255, 0.4);">concierge@samantharobertsonmiller.com</p>
+            </div>
+            
+            <div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Consultation Briefing Securely Transmitted.');">
+                    <div class="form-group">
+                        <input type="text" id="name" class="form-input" placeholder=" " required>
+                        <label for="name" class="form-label">Full Legal Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" class="form-input" placeholder=" " required>
+                        <label for="email" class="form-label">Secure Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="manuscript" class="form-input" placeholder=" " required>
+                        <label for="manuscript" class="form-label">Current Title / Genre Profile</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" class="form-input" rows="4" placeholder=" " style="resize:none;" required></textarea>
+                        <label for="message" class="form-label">Tell us about your masterpiece</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit Briefing</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Minimalist Footer -->
+    <footer>
+        <p>&copy; 2026 Samantharobertsonmiller. All Institutional Rights Reserved. Crafted for Literary Icons.</p>
+    </footer>
+
+</body>
+</html>
